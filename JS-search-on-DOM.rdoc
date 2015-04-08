@@ -1,4 +1,4 @@
-# JS search on DOM
+= JS search on DOM
 
 `<input type=”text” class=”search”>`
 `<input type=”text” class=”submit”>`
