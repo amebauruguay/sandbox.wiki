@@ -8,7 +8,7 @@
 <li>item 4</li>
 </ul>}))
 Queremos que el listado de items se filtre si el usuario introduce algo en el search.
-
+(({654}))
 Establecemos un ‘listener’ en el campo de busqueda.
 
 $(‘.search’).keyup(filtrar);
