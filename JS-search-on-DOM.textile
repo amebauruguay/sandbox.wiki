@@ -1,6 +1,8 @@
 Queremos que el listado de items se filtre si el usuario introduce algo en el search.
 
-<pre>HTML<code><input type=”text” class=”search”>
+*HTML*
+
+<pre><code><input type=”text” class=”search”>
 <input type=”text” class=”submit”>
 <ul>
 <li>item 1</li>
