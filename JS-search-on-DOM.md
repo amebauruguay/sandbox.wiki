@@ -1,13 +1,12 @@
-<input type=”text” class=”search”>
+`<input type=”text” class=”search”>
 <input type=”text” class=”submit”>
 <ul>
-	<li>item 1</li>
+<li>item 1</li>
 <li>item 2</li>
 <li>item 3</li>
 <li>item 4</li>
-</ul>
+</ul>`
 
-`45`
 Queremos que el listado de items se filtre si el usuario introduce algo en el search.
 
 Establecemos un ‘listener’ en el campo de busqueda.
