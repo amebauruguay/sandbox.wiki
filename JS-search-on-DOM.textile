@@ -1,5 +1,4 @@
-<pre><code>
-<input type=”text” class=”search”>
+<pre><code><input type=”text” class=”search”>
 <input type=”text” class=”submit”>
 <ul>
 <li>item 1</li>
