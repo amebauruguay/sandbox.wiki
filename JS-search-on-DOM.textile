@@ -12,21 +12,18 @@ Queremos que el listado de items se filtre si el usuario introduce algo en el se
 </ul></code></pre>
 
 
-//Establecemos un ‘listener’ en el campo de busqueda.
+_Establecemos un ‘listener’ en el campo de busqueda._
 
-$(‘.search’).keyup(filtrar);
+<pre><code>$(‘.search’).keyup(filtrar);
 
-//Definimos que elementos vamos a filtrar
-
-function filtrar() {
+_Definimos que elementos vamos a filtrar_
+<pre><code>function filtrar() {
 	$(‘.itemsToSearch li’).each(hideOrShow);
-}
+}</code></pre>
 
 
-//Mostramos / ocultamos el elemento
-
-
-function hideOrShow(){
+_Mostramos / ocultamos el elemento_
+<pre><code>function hideOrShow(){
 var seachfor = $(‘.search’).val();
 var seachIn = $(this).text();
 if(searchIn.indexOf(searchFor) >= 0) {
@@ -34,6 +31,6 @@ $(this).show();
 } else {
 	$(this).hide();
 }
-}
+}</code></pre>
 
 "Ver Archivo":https://github.com/amebauruguay/sandbox/blob/master/jquery/searchOnDom.html
